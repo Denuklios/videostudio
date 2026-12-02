@@ -19,7 +19,7 @@ szenen = [
     {"kopf": "Kapitel 2 + <b>E-Mails</b>", "label": "SCHRITT 1/3",
      "text": "Beende Kapitel zwei. Dann fotografierst du mit dem Handy zwei geheime E-Mails. Die Orte stehen in der Beschreibung."},
     {"kopf": "Die <b>Hütte</b> am See", "label": "SCHRITT 2/3",
-     "text": "Fahr zur Evergreen-Hütte am Tallaloko-See."},
+     "text": "Fahr zur Evergreen-Hütte am See."},
     {"kopf": "Code: <b>7304</b>", "label": "SCHRITT 3/3",
      "text": "Gib an der Tür den Code 7304 ein."},
     {"kopf": "Die <b>Beute</b>",
@@ -28,7 +28,7 @@ szenen = [
      "text": "Speicher dir das und folg für mehr!", "min_dauer": 2.2},
 ]
 BILDER = ["denkmal", "denkmal", "huette", "huette", "tuer", "raum"]
-OBJ = {"denkmal": ("denkmal", 540, 1000), "huette": ("huette", 540, 1000), "tuer": ("tastatur", 540, 1000), "raum": ("beute", 540, 1150)}
+OBJ = {"denkmal": ("denkmal", 540, 1000), "huette": ("huette", 480, 1020), "tuer": ("tastatur", 700, 1150), "raum": ("beute", 600, 1150)}
 def hv(n, wort, art="puls", glanz=MAG):
     m, x, y = OBJ[n]
     return hervorheben(x, y, maske=M(m), art=art, glanz=glanz, wort=wort) if hat(m) else ""
