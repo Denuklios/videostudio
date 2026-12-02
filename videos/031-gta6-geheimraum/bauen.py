@@ -45,7 +45,7 @@ FX = [
     [fx_farbschnitte(["4", "PFERDE", "1", "RÄTSEL"], wort="rätsel", dauer=1.4)],
     [fx_streifen("ORTE IN DER BESCHREIBUNG", wort="beschreibung", dauer=1.6)],
     [],
-    [fx_explosion(7304, nach="", unter="DER CODE", wort="code", plus=-.2, dauer=1.8)],
+    [fx_streifen("CODE: 7304", wort="code", dauer=2.0)],
     [fx_explosion(60000, nach=" $", unter="SCHMUCK", wort="schmuck", plus=-.2, dauer=1.8)],
 ]
 for i, sz in enumerate(szenen[:-1]):
