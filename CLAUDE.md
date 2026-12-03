@@ -71,6 +71,10 @@ die bei anderen funktionieren, ein bisschen abgewandelt.“ (Führerschein-/Umta
 - **Bild-Prompts (Wunsch des Nutzers 24.11.: „Prompts so anlegen, dass es so macht, wie du es haben willst“):** jeder Prompt
   beginnt mit „Vertical 9:16 portrait format, tall composition, main subject centered in the middle third,“ – der Nutzer
   erzeugt Bilder teils selbst; Querformat-Bilder werden sonst nur mit unscharfem Rand ins Hochformat gesetzt.
+- **GTA-Bild-Prompts (3.12.: „sehen nicht nach GTA aus“ → 2. Fassung „besser“):** immer „third-person PS5 open-world crime
+  game screenshot set in modern Vice City Florida, the player character seen from behind …, GTA-style realistic game graphics,
+  saturated colors, no HUD, no text, no logos“ – Spielfigur von hinten, Florida-Farben, Palmen/Neon/Motel. Keine echten
+  Rockstar-Figuren (Jason, Lucia, Michael …); Bilder mit Ähnlichkeit zu bekannten Figuren neu erzeugen lassen.
 - **Stimme (24.11.):** Qwen3 **Design „TikTok“** (`design_tiktok`, Standard in `stimme.py`), Tempo ×1,2. Ryan war „zu langsam,
   klingt kacke“. Keine Lautschrift-Tricks.
 
