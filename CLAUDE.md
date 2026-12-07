@@ -178,6 +178,10 @@ die bei anderen funktionieren, ein bisschen abgewandelt.“ (Führerschein-/Umta
   Start: `/root/mpt-venv/bin/python -m streamlit run webui/Main.py --server.headless true` (Port 8501) oder API `main.py`.
   Braucht für echte Videos einen LLM-Schlüssel und einen Pexels-/Pixabay-Schlüssel (über request_credential, nie im Chat).
   Chatterbox wurde dafür am 7.12. gelöscht (Platz); bei Bedarf neu installieren.
+  Eingerichtet 7.12.: Videoquelle Pixabay, Sprachmodell Gemini (`gemini-3.5-flash-lite`), Schlüssel nur lokal in `config.toml`
+  (nicht im Git). Gemini klappt nur mit `?key=` in der URL (Proxy überschreibt den Header) → `app/services/llm.py` lokal angepasst.
+  Proxy-Zertifikat ist an certifi der venv angehängt (sonst scheitert edge-tts). Test: `cli.py --video-subject "…" --video-language de-DE
+  --video-source pixabay --video-aspect 9:16 --voice-name de-DE-ConradNeural-Male` → `storage/tasks/<id>/final-1.mp4`.
 - **Whisper + Piper (Wunsch des Nutzers 21.11., lokal und kostenlos):** venv `/root/stimme-venv` (piper-tts, faster-whisper).
   - **Sprachcheck:** `/root/stimme-venv/bin/python engine/sprachcheck.py <wav> "Text"` → erkannter Text + Übereinstimmung %;
     bei < 85 % Zeile umformulieren/neu erzeugen. Für wichtige Sätze (Hook, Pointe, Zahlen) nutzen.
