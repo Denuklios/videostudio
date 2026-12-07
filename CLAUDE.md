@@ -172,6 +172,12 @@ die bei anderen funktionieren, ein bisschen abgewandelt.“ (Führerschein-/Umta
   Lemo-Befehl `export PATH=/root/ffmpeg7/ffmpeg-7.0.2-amd64-static:$PATH`. Fehlt der Ordner (neue Umgebung): vom Nutzer erlaubt (21.11.),
   `mkdir -p /root/ffmpeg7 && cd /root/ffmpeg7 && curl -sLO https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz`,
   md5 mit der `.md5`-Datei daneben prüfen, entpacken. Unsere eigene Engine nutzt weiter das System-ffmpeg.
+- **MoneyPrinterTurbo (Wunsch des Nutzers 7.12.):** liegt in `/home/user/MoneyPrinterTurbo`, venv `/root/mpt-venv`
+  (fehlt es: `git clone --depth 1 https://github.com/harry0703/MoneyPrinterTurbo /home/user/MoneyPrinterTurbo`,
+  `python3 -m venv /root/mpt-venv && /root/mpt-venv/bin/pip install -r requirements.txt`, `cp config.example.toml config.toml`).
+  Start: `/root/mpt-venv/bin/python -m streamlit run webui/Main.py --server.headless true` (Port 8501) oder API `main.py`.
+  Braucht für echte Videos einen LLM-Schlüssel und einen Pexels-/Pixabay-Schlüssel (über request_credential, nie im Chat).
+  Chatterbox wurde dafür am 7.12. gelöscht (Platz); bei Bedarf neu installieren.
 - **Whisper + Piper (Wunsch des Nutzers 21.11., lokal und kostenlos):** venv `/root/stimme-venv` (piper-tts, faster-whisper).
   - **Sprachcheck:** `/root/stimme-venv/bin/python engine/sprachcheck.py <wav> "Text"` → erkannter Text + Übereinstimmung %;
     bei < 85 % Zeile umformulieren/neu erzeugen. Für wichtige Sätze (Hook, Pointe, Zahlen) nutzen.
