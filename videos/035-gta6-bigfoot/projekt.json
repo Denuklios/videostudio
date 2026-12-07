@@ -47,7 +47,7 @@
   {
    "kopf": "Der <b>Sumpf</b>",
    "label": "SCHRITT 1/3",
-   "text": "Fahr in die Sümpfe südlich von Hamlet. Rund um den großen See.",
+   "text": "Fahr in die Sümpfe südlich von Hamlet. Rund um den großen See, wo die Bäume mitten im Wasser stehen.",
    "foto": "bilder/sumpf.png",
    "ueber": "",
    "fx": [],
@@ -56,7 +56,7 @@
   {
    "kopf": "Hör <b>genau</b> hin",
    "label": "SCHRITT 2/3",
-   "text": "Steig aus und sei leise. Hörst du ein Knurren, folg dem Geräusch.",
+   "text": "Steig aus und sei ganz leise. Hörst du ein tiefes Knurren, folg sofort dem Geräusch.",
    "foto": "bilder/lauschen.png",
    "ueber": "",
    "fx": [
@@ -81,7 +81,7 @@
   },
   {
    "kopf": "Spar dir die <b>Munition</b>",
-   "text": "Schieß nicht! Er rennt sowieso weg. Und das geht schon nach der ersten Mission.",
+   "text": "Schieß nicht! Er rennt sowieso weg. Und das Beste: Das geht schon nach der allerersten Mission. Ohne Zeitlimit.",
    "foto": "bilder/flucht.png",
    "ueber": "",
    "fx": [
