@@ -1,0 +1,125 @@
+{
+ "titel": "Wie schaltet man die geheimen Radiosender in GTA 6 frei?",
+ "datei": "gta6-radio",
+ "stil": {
+  "bg1": "#0a0418",
+  "bg2": "#2a0a3a",
+  "akzent": "#ff4fd8",
+  "text": "#ffffff",
+  "form": "#3ff0ff"
+ },
+ "cover": {
+  "titel": "GTA 6: <b>Geheime Sender</b>",
+  "szene": 0
+ },
+ "hook": {
+  "text": "GTA 6<br><b>GEHEIM-RADIO</b>",
+  "dauer": 1.3
+ },
+ "musik": "spannend",
+ "emojis": {
+  "radiosender": "📻",
+  "handy": "📱",
+  "poster": "🎵",
+  "flyer": "📄",
+  "mixtape": "🎧",
+  "hundert": "💯"
+ },
+ "szenen": [
+  {
+   "kopf": "GTA 6: <b>Geheime Sender</b>",
+   "text": "Wie schaltet man die geheimen Radiosender in GTA 6 frei? Es gibt zwei. Und einen davon moderiert Kodak Black.",
+   "foto": "bilder/club.png",
+   "ueber": "",
+   "fx": [
+    {
+     "typ": "farbschnitte",
+     "dauer": 1.4,
+     "woerter": [
+      "2 SENDER",
+      "GEHEIM",
+      "GRATIS"
+     ],
+     "wort": "zwei"
+    }
+   ],
+   "bild": ""
+  },
+  {
+   "kopf": "The <b>Vault</b>",
+   "label": "SENDER 1/2",
+   "text": "Geh in den Nachtclub The Vault in Downtown Vice City. Scann mit dem Handy das rote Poster neben dem Geldautomaten.",
+   "foto": "bilder/club.png",
+   "ueber": "",
+   "fx": [],
+   "bild": ""
+  },
+  {
+   "kopf": "Nur das <b>rote</b> Poster!",
+   "text": "Achtung, nicht das türkise daneben! Ein Scan reicht, und der Sender läuft ab jetzt im Autoradio.",
+   "foto": "bilder/radio.png",
+   "ueber": "<g data-beben=\"1.1\" data-bdauer=\"0.5\" data-ton=\"bass\" data-wort=\"achtung\"></g>",
+   "fx": [
+    {
+     "typ": "streifen",
+     "dauer": 1.3,
+     "text": "NUR ROT!",
+     "voll": false,
+     "wort": "achtung"
+    }
+   ],
+   "bild": ""
+  },
+  {
+   "kopf": "Vier <b>Flyer</b>",
+   "label": "SENDER 2/2",
+   "text": "Für den zweiten brauchst du vier Flyer. Drei hängen in La Perle, in einem Restaurant, einem Tattoo-Studio und einem Laden.",
+   "foto": "bilder/viertel.png",
+   "ueber": "",
+   "fx": [
+    {
+     "typ": "punkte",
+     "dauer": 2.0,
+     "text": "4",
+     "unter": "FLYER",
+     "y": 820,
+     "wort": "vier"
+    }
+   ],
+   "bild": ""
+  },
+  {
+   "kopf": "Kodak Black <b>On Demand</b>",
+   "text": "Der vierte hängt im Club Jack of Hearts, erst ab Kapitel drei. Dann hörst du das Mixtape unter On Demand. Und beide zählen für hundert Prozent.",
+   "foto": "bilder/flyer.png",
+   "ueber": "",
+   "fx": [
+    {
+     "typ": "streifen",
+     "dauer": 1.4,
+     "text": "100 %",
+     "voll": false,
+     "wort": "hundert"
+    }
+   ],
+   "bild": ""
+  },
+  {
+   "kopf": "Speichern & <b>folgen</b>",
+   "text": "Speicher dir das und folg für mehr!",
+   "min_dauer": 2.2,
+   "foto": "../../kanal/schluss.png",
+   "ueber": "<defs><mask id=\"hm1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-wort=\"folg\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn1)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-wort=\"folg\" style=\"transform-box:view-box;transform-origin:540px 860px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm1)\"/></g>",
+   "fx": [
+    {
+     "typ": "strahlen",
+     "dauer": 3.0,
+     "x": 540,
+     "y": 860,
+     "d": 0.0
+    }
+   ],
+   "bild": ""
+  }
+ ]
+}
