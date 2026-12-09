@@ -29,7 +29,7 @@
    "kopf": "GTA 6: <b>Scarface-Waffe</b>",
    "text": "Wie bekommt man die Scarface-Waffe in GTA 6? Eine Maschinenpistole, die du nirgends kaufen kannst. Und Schritt drei ist der Trick.",
    "foto": "bilder/zimmer.png",
-   "ueber": "",
+   "ueber": "<defs><mask id=\"hm1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/037-gta6-scarface/bilder/maske_koffer.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/037-gta6-scarface/bilder/maske_koffer_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"maschinenpistole\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn1)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"maschinenpistole\" style=\"transform-box:view-box;transform-origin:657px 822px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm1)\"/></g>",
    "fx": [
     {
      "typ": "farbschnitte",
@@ -42,6 +42,11 @@
      "wort": "maschinenpistole"
     }
    ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/037-gta6-scarface/bilder/maske_koffer.png",
+    "x": 657,
+    "y": 822
+   },
    "bild": ""
   },
   {
@@ -49,7 +54,7 @@
    "label": "SCHRITT 1/3",
    "text": "Fahr zum Sunlite Motel in Ocean Beach. Aber nur mittags, zwischen zwölf und eins im Spiel.",
    "foto": "bilder/mittag.png",
-   "ueber": "",
+   "ueber": "<defs><mask id=\"hm2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/037-gta6-scarface/bilder/maske_uhr.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/037-gta6-scarface/bilder/maske_uhr_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"zwölf\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn2)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"zwölf\" style=\"transform-box:view-box;transform-origin:600px 375px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm2)\"/></g>",
    "fx": [
     {
      "typ": "uhr",
@@ -61,6 +66,11 @@
      "wort": "mittags"
     }
    ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/037-gta6-scarface/bilder/maske_uhr.png",
+    "x": 600,
+    "y": 375
+   },
    "bild": ""
   },
   {
@@ -68,7 +78,7 @@
    "label": "SCHRITT 2/3",
    "text": "Unten an der Straße siehst du einen Tatort. Geh in den zweiten Stock und drück gegen die verschlossene Tür.",
    "foto": "bilder/motel.png",
-   "ueber": "",
+   "ueber": "<defs><mask id=\"hm3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/037-gta6-scarface/bilder/maske_spieler.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/037-gta6-scarface/bilder/maske_spieler_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"tür\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn3)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"tür\" style=\"transform-box:view-box;transform-origin:430px 1190px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm3)\"/></g>",
    "fx": [
     {
      "typ": "streifen",
@@ -78,6 +88,11 @@
      "wort": "zweiten"
     }
    ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/037-gta6-scarface/bilder/maske_spieler.png",
+    "x": 430,
+    "y": 1190
+   },
    "bild": ""
   },
   {
@@ -95,14 +110,24 @@
      "wort": "plötzlich"
     }
    ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/037-gta6-scarface/bilder/maske_spieler.png",
+    "x": 430,
+    "y": 1190
+   },
    "bild": ""
   },
   {
    "kopf": "Little <b>Friend</b>",
    "text": "Drinnen liegt die legendäre Maschinenpistole mit Schalldämpfer. Schnapp sie dir und hau ab, denn die Polizei kommt gleich.",
    "foto": "bilder/flucht.png",
-   "ueber": "",
+   "ueber": "<defs><mask id=\"hm4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/037-gta6-scarface/bilder/maske_polizei.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/037-gta6-scarface/bilder/maske_polizei_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"polizei\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn4)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"polizei\" style=\"transform-box:view-box;transform-origin:790px 760px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm4)\"/></g>",
    "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/037-gta6-scarface/bilder/maske_polizei.png",
+    "x": 790,
+    "y": 760
+   },
    "bild": ""
   },
   {
@@ -110,7 +135,7 @@
    "text": "Speicher dir das und folg für mehr!",
    "min_dauer": 2.2,
    "foto": "../../kanal/schluss.png",
-   "ueber": "<defs><mask id=\"hm1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-wort=\"folg\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn1)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-wort=\"folg\" style=\"transform-box:view-box;transform-origin:540px 860px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm1)\"/></g>",
+   "ueber": "<defs><mask id=\"hm5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-wort=\"folg\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn5)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-wort=\"folg\" style=\"transform-box:view-box;transform-origin:540px 860px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm5)\"/></g>",
    "fx": [
     {
      "typ": "strahlen",
