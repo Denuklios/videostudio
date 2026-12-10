@@ -120,11 +120,41 @@ def _schneiden(sig, t0, t1, ziel, sr=24000):
     roh.unlink()
 
 
+KANAL = Path(__file__).resolve().parents[1] / "kanal"
+SCHLUSS_TEXT = "speicherdirdasundfolgfürmehr"
+
+
+def fester_schluss(projekt):
+    """Wunsch des Nutzers 10.12.: am Ende wurde „Speicher dir das und folg für mehr!“ geschrien (die Design-Stimme
+    steigert sich über den ganzen Text). Der Standard-Schlusssatz kommt deshalb immer aus einer ruhigen, festen
+    Aufnahme (kanal/schluss_stimme.wav, 100 % Sprachcheck) und wird nicht mehr mitgesprochen."""
+    import re
+    wav, js = KANAL / "schluss_stimme.wav", KANAL / "schluss_stimme.json"
+    letzter = re.sub(r"[^a-zäöüß]", "", projekt["szenen"][-1]["text"].lower())
+    if letzter == SCHLUSS_TEXT and wav.exists() and js.exists():
+        woerter = json.loads(js.read_text())
+        txt = projekt["szenen"][-1]["text"].split()
+        for w, t in zip(woerter, txt): w["wort"] = t   # Untertitel = Skript („folg“, nicht „Volk“)
+        return wav, woerter
+    return None
+
+
+def tonhoehe_pruefen(wavs):
+    """Warnt, wenn eine Szene deutlich höher liegt als der Anfang (= Stimme fängt an zu schreien)."""
+    try:
+        r = subprocess.run([QWEN_PY, str(Path(__file__).with_name("tonhoehe.py"))] + [str(w) for w in wavs],
+                           capture_output=True, text=True, timeout=600)
+        print(r.stdout.strip())
+    except Exception as e:
+        print("Tonhöhen-Prüfung übersprungen:", e)
+
+
 def qwen_vorbereiten(projekt, audio, ordner):
     """Ganzer Text in einem Durchgang (gleiche Stimme), dann mit Whisper-Wortzeiten in Szenen schneiden."""
     import difflib, re
     st = qwen_stimme_fuer(ordner, projekt)
-    texte = [sz["text"].strip() for sz in projekt["szenen"]]
+    schluss = fester_schluss(projekt)
+    texte = [sz["text"].strip() for sz in (projekt["szenen"][:-1] if schluss else projekt["szenen"])]
     # Aussprache: {"GTA": "G T A", "6": "sechs"} – nur für die Stimme; Untertitel zeigen den Originaltext
     aus = projekt.get("aussprache", {})
     def sprich(w):
@@ -177,6 +207,10 @@ def qwen_vorbereiten(projekt, audio, ordner):
             w, we = ww[zu[k]], ww[zu_ende[k]]
             ws.append({"wort": txw, "start": max(0, (w["start"] - t0) / TEMPO), "ende": max(0, (we["ende"] - t0) / TEMPO)})
         teile.append((mp3, ws))
+    if schluss:
+        teile.append(schluss)
+        print("Schluss: feste ruhige Aufnahme (kanal/schluss_stimme.wav)")
+    tonhoehe_pruefen([t[0] for t in teile])
     print("Qwen3-Stimme:", st)
     return teile
 

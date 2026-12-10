@@ -75,6 +75,11 @@ die bei anderen funktionieren, ein bisschen abgewandelt.“ (Führerschein-/Umta
   game screenshot set in modern Vice City Florida, the player character seen from behind …, GTA-style realistic game graphics,
   saturated colors, no HUD, no text, no logos“ – Spielfigur von hinten, Florida-Farben, Palmen/Neon/Motel. Keine echten
   Rockstar-Figuren (Jason, Lucia, Michael …); Bilder mit Ähnlichkeit zu bekannten Figuren neu erzeugen lassen.
+- **Nicht schreien (Wunsch des Nutzers 10.12.: „brüllt voll los“, Kommentare „warum werde ich angeschrien?“):** Die Design-Stimme
+  steigert sich über den ganzen Text und schrie am Ende (Tonhöhe 150 → 290 Hz). Deshalb: Schlusssatz „Speicher dir das und folg
+  für mehr!“ kommt automatisch aus der festen ruhigen Aufnahme `kanal/schluss_stimme.wav` (nicht mitsprechen lassen).
+  `stimme.py` druckt danach „Tonhöhe je Szene“ – bei **WARNUNG** (Szene > 35 % über dem Anfang) Satz ruhiger formulieren
+  (kein „!“, kürzer) und neu erzeugen; NIE ein Video mit WARNUNG veröffentlichen.
 - **Stimme (24.11.):** Qwen3 **Design „TikTok“** (`design_tiktok`, Standard in `stimme.py`), Tempo ×1,2. Ryan war „zu langsam,
   klingt kacke“. Keine Lautschrift-Tricks.
 
