@@ -30,7 +30,7 @@
    "kopf": "GTA 6: <b>Vice-City-Portal</b>",
    "text": "Wie öffnet man das Vice City Portal in GTA 6? Es bringt dich zurück in einen Club von zweitausendzwei. Und am Ende gibt es eine Belohnung.",
    "foto": "bilder/portal.png",
-   "ueber": "",
+   "ueber": "<defs><mask id=\"hm1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/038-gta6-portal/bilder/maske_tor.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/038-gta6-portal/bilder/maske_tor_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"portal\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn1)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"portal\" style=\"transform-box:view-box;transform-origin:548px 735px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm1)\"/></g>",
    "fx": [
     {
      "typ": "farbschnitte",
@@ -43,6 +43,11 @@
      "wort": "zurück"
     }
    ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/038-gta6-portal/bilder/maske_tor.png",
+    "x": 548,
+    "y": 735
+   },
    "bild": ""
   },
   {
@@ -50,8 +55,13 @@
    "label": "SCHRITT 1/3",
    "text": "Klettere mit Jason auf den großen Funkturm auf Key Lento. Oben ziehst du den Hebel und drückst den Knopf am Fernseher.",
    "foto": "bilder/turm.png",
-   "ueber": "",
+   "ueber": "<defs><mask id=\"hm2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/038-gta6-portal/bilder/maske_turm.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/038-gta6-portal/bilder/maske_turm_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"hebel\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn2)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"hebel\" style=\"transform-box:view-box;transform-origin:465px 840px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm2)\"/></g>",
    "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/038-gta6-portal/bilder/maske_turm.png",
+    "x": 465,
+    "y": 840
+   },
    "bild": ""
   },
   {
@@ -59,7 +69,7 @@
    "label": "SCHRITT 2/3",
    "text": "Dann fährst du zwölf Umspannwerke ab und drückst an jedem einen Schalter. Wechsel nie die Figur, sonst geht alles von vorn los.",
    "foto": "bilder/umspann.png",
-   "ueber": "",
+   "ueber": "<defs><mask id=\"hm3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/038-gta6-portal/bilder/maske_kasten.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/038-gta6-portal/bilder/maske_kasten_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"schalter\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn3)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"schalter\" style=\"transform-box:view-box;transform-origin:780px 1130px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm3)\"/></g>",
    "fx": [
     {
      "typ": "punkte",
@@ -70,6 +80,11 @@
      "wort": "zwölf"
     }
    ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/038-gta6-portal/bilder/maske_kasten.png",
+    "x": 780,
+    "y": 1130
+   },
    "bild": ""
   },
   {
@@ -77,7 +92,7 @@
    "label": "SCHRITT 3/3",
    "text": "Danach kommt eine Nachricht: Reaktor zwei, neunzehn bis sechs Uhr. Geh nachts ins Kraftwerk, dort leuchtet das Portal.",
    "foto": "bilder/portal.png",
-   "ueber": "",
+   "ueber": "<defs><mask id=\"hm4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/038-gta6-portal/bilder/maske_tor.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/038-gta6-portal/bilder/maske_tor_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"leuchtet\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn4)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"leuchtet\" style=\"transform-box:view-box;transform-origin:548px 735px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm4)\"/></g>",
    "fx": [
     {
      "typ": "uhr",
@@ -89,13 +104,18 @@
      "wort": "neunzehn"
     }
    ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/038-gta6-portal/bilder/maske_tor.png",
+    "x": 548,
+    "y": 735
+   },
    "bild": ""
   },
   {
    "kopf": "Zurück <b>auf die PS2</b>",
    "text": "Plötzlich stehst du im Malibu Club und alles sieht aus wie früher. Als Belohnung bekommst du Tommys Hemd und ein Motorrad.",
    "foto": "bilder/club.png",
-   "ueber": "<g data-beben=\"1.1\" data-bdauer=\"0.5\" data-ton=\"bass\" data-wort=\"plötzlich\"></g>",
+   "ueber": "<g data-beben=\"1.1\" data-bdauer=\"0.5\" data-ton=\"bass\" data-wort=\"plötzlich\"></g><defs><mask id=\"hm5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/038-gta6-portal/bilder/maske_figur.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/038-gta6-portal/bilder/maske_figur_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"hemd\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn5)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"hemd\" style=\"transform-box:view-box;transform-origin:532px 1215px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm5)\"/></g>",
    "fx": [
     {
      "typ": "streifen",
@@ -105,6 +125,11 @@
      "wort": "plötzlich"
     }
    ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/038-gta6-portal/bilder/maske_figur.png",
+    "x": 532,
+    "y": 1215
+   },
    "bild": ""
   },
   {
@@ -112,7 +137,7 @@
    "text": "Speicher dir das und folg für mehr!",
    "min_dauer": 2.2,
    "foto": "../../kanal/schluss.png",
-   "ueber": "<defs><mask id=\"hm1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-wort=\"folg\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn1)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-wort=\"folg\" style=\"transform-box:view-box;transform-origin:540px 860px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm1)\"/></g>",
+   "ueber": "<defs><mask id=\"hm6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-wort=\"folg\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn6)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-wort=\"folg\" style=\"transform-box:view-box;transform-origin:540px 860px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm6)\"/></g>",
    "fx": [
     {
      "typ": "strahlen",

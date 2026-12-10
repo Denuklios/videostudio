@@ -26,7 +26,7 @@ szenen = [
      "text": "Speicher dir das und folg für mehr!", "min_dauer": 2.2},
 ]
 BILDER = ["portal", "turm", "umspann", "portal", "club"]
-OBJ = {"portal": ("tor", 540, 900), "turm": ("turm", 540, 900), "umspann": ("spieler", 540, 1200), "club": ("figur", 540, 1200)}
+OBJ = {"portal": ("tor", 548, 735), "turm": ("turm", 465, 840), "umspann": ("kasten", 780, 1130), "club": ("figur", 532, 1215)}
 def hv(n, wort, art="puls", glanz=MAG):
     m, x, y = OBJ[n]
     return hervorheben(x, y, maske=M(m), art=art, glanz=glanz, wort=wort) if hat(m) else ""
