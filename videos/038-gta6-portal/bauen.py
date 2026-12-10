@@ -13,7 +13,7 @@ hat = lambda n: (B / f"maske_{n}.png").exists()
 
 szenen = [
     {"kopf": "GTA 6: <b>Vice-City-Portal</b>",
-     "text": "Wie öffnet man das Vice-City-Portal in GTA 6? Es bringt dich zurück in einen Club von zweitausendzwei. Und am Ende gibt es eine Belohnung."},
+     "text": "Wie öffnet man das Vice City Portal in GTA 6? Es bringt dich zurück in einen Club von zweitausendzwei. Und am Ende gibt es eine Belohnung."},
     {"kopf": "Der <b>Funkturm</b>", "label": "SCHRITT 1/3",
      "text": "Klettere mit Jason auf den großen Funkturm auf Key Lento. Oben ziehst du den Hebel und drückst den Knopf am Fernseher."},
     {"kopf": "12 <b>Umspannwerke</b>", "label": "SCHRITT 2/3",
