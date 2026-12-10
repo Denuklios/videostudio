@@ -15,13 +15,13 @@ szenen = [
     {"kopf": "GTA 6: <b>Vice-City-Portal</b>",
      "text": "Wie öffnet man das Vice-City-Portal in GTA 6? Es bringt dich zurück in einen Club von zweitausendzwei. Und am Ende gibt es eine Belohnung."},
     {"kopf": "Der <b>Funkturm</b>", "label": "SCHRITT 1/3",
-     "text": "Klettere mit Jason auf den Funkturm von Badger auf Key Lento. Zieh oben den Hebel und drück den Knopf neben dem Fernseher."},
+     "text": "Klettere mit Jason auf den großen Funkturm auf Key Lento. Oben ziehst du den Hebel und drückst den Knopf am Fernseher."},
     {"kopf": "12 <b>Umspannwerke</b>", "label": "SCHRITT 2/3",
      "text": "Dann fährst du zwölf Umspannwerke ab und drückst an jedem einen Schalter. Wechsel nie die Figur, sonst geht alles von vorn los."},
     {"kopf": "Reaktor <b>2</b>", "label": "SCHRITT 3/3",
      "text": "Danach kommt eine Nachricht: Reaktor zwei, neunzehn bis sechs Uhr. Geh nachts ins Kraftwerk, dort leuchtet das Portal."},
     {"kopf": "Zurück <b>auf die PS2</b>",
-     "text": "Plötzlich stehst du im Malibu Club und alles sieht aus wie früher. Als Belohnung gibt es Tommys Hawaiihemd und ein Motorrad."},
+     "text": "Plötzlich stehst du im Malibu Club und alles sieht aus wie früher. Als Belohnung bekommst du Tommys Hemd und ein Motorrad."},
     {"kopf": "Speichern & <b>folgen</b>",
      "text": "Speicher dir das und folg für mehr!", "min_dauer": 2.2},
 ]
@@ -35,7 +35,7 @@ UEBER = [
     hv("turm", "hebel", "blink", CYAN),
     hv("umspann", "schalter"),
     hv("portal", "leuchtet", "blink", CYAN),
-    beben(1.1, .5, wort="plötzlich") + hv("club", "hawaiihemd"),
+    beben(1.1, .5, wort="plötzlich") + hv("club", "hemd"),
 ]
 FX = [
     [fx_farbschnitte(["GEHEIM", "PORTAL", "2002"], wort="zurück", dauer=1.4)],
@@ -63,7 +63,7 @@ projekt = {
     "cover": {"titel": "GTA 6: <b>Vice-City-Portal</b>", "szene": 0},
     "hook": {"text": "GTA 6<br><b>GEHEIMES PORTAL</b>", "dauer": 1.3},
     "musik": "spannend",
-    "emojis": {"portal": "🌀", "funkturm": "📡", "umspannwerke": "⚡", "nachricht": "📱", "hawaiihemd": "🌺", "motorrad": "🏍️"},
+    "emojis": {"portal": "🌀", "funkturm": "📡", "umspannwerke": "⚡", "nachricht": "📱", "hemd": "🌺", "motorrad": "🏍️"},
     "szenen": szenen,
 }
 (HIER / "projekt.json").write_text(json.dumps(projekt, ensure_ascii=False, indent=1))

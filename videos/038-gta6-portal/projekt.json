@@ -22,7 +22,7 @@
   "funkturm": "📡",
   "umspannwerke": "⚡",
   "nachricht": "📱",
-  "hawaiihemd": "🌺",
+  "hemd": "🌺",
   "motorrad": "🏍️"
  },
  "szenen": [
@@ -48,7 +48,7 @@
   {
    "kopf": "Der <b>Funkturm</b>",
    "label": "SCHRITT 1/3",
-   "text": "Klettere mit Jason auf den Funkturm von Badger auf Key Lento. Zieh oben den Hebel und drück den Knopf neben dem Fernseher.",
+   "text": "Klettere mit Jason auf den großen Funkturm auf Key Lento. Oben ziehst du den Hebel und drückst den Knopf am Fernseher.",
    "foto": "bilder/turm.png",
    "ueber": "",
    "fx": [],
@@ -93,7 +93,7 @@
   },
   {
    "kopf": "Zurück <b>auf die PS2</b>",
-   "text": "Plötzlich stehst du im Malibu Club und alles sieht aus wie früher. Als Belohnung gibt es Tommys Hawaiihemd und ein Motorrad.",
+   "text": "Plötzlich stehst du im Malibu Club und alles sieht aus wie früher. Als Belohnung bekommst du Tommys Hemd und ein Motorrad.",
    "foto": "bilder/club.png",
    "ueber": "<g data-beben=\"1.1\" data-bdauer=\"0.5\" data-ton=\"bass\" data-wort=\"plötzlich\"></g>",
    "fx": [
