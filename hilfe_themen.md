@@ -13,6 +13,7 @@ Keine Spielszenen, Logos oder Rockstar-Figuren – eigene Bilder.
 - [x] GTA 6 geheime Radiosender → videos/036-gta6-radio (geplant 8.12. 16:00, Metricool 458907579)
 - [x] Wie bekommt man die Scarface-Waffe in GTA 6? → videos/037-gta6-scarface (geplant 9.12. 16:00, Metricool 460390008)
 - [x] Wie öffnet man das Vice-City-Portal in GTA 6? → videos/038-gta6-portal (geplant 10.12. 16:00, Metricool 461963581)
+- [x] Wo findet man die geheime Forschungsstation in GTA 6? → videos/039-gta6-forschung (geplant 11.12. 16:00, Metricool 463553854)
 - [ ] GTA 6 versteckte Mechaniken: Safe mit jeder Explosion öffnen, Fokus-Modus (beide Sticks drücken), Essen beim Fahren (Kotaku, Red Bull)
 - [ ] GTA 6 Anfängerfehler: Kapitel-1-Geld nicht horten (wird nicht übernommen? prüfen), Schalldämpfer bei Ammu-Nation, Garage kaufen
 - [ ] GTA 6 schnell reisen: öffentliche Verkehrsmittel, RydeMe, Figurenwechsel (Kotaku)
