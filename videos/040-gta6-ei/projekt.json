@@ -48,7 +48,7 @@
   {
    "kopf": "Der <b>Funkturm</b>",
    "label": "SCHRITT 1/3",
-   "text": "Fahr nach Bluegrass, nördlich von Hamlet. Dort steht ein riesiger rot-weißer Funkturm.",
+   "text": "Fahr nach Bluegrass, nördlich von Hamlet. Dort steht ein riesiger rot-weißer Funkturm, der höchste weit und breit.",
    "foto": "bilder/turm.png",
    "ueber": "",
    "fx": [],
@@ -76,7 +76,7 @@
   {
    "kopf": "Das <b>Nest</b>",
    "label": "SCHRITT 3/3",
-   "text": "Oben liegt ein Vogelnest mit bunten Eiern. Nimm eins und wirf es mit voller Kraft nach unten.",
+   "text": "Oben liegt ein Vogelnest mit bunt bemalten Eiern, wie zu Ostern. Nimm eins und wirf es mit voller Kraft nach unten.",
    "foto": "bilder/nest.png",
    "ueber": "",
    "fx": [],
@@ -84,7 +84,7 @@
   },
   {
    "kopf": "Volltreffer!",
-   "text": "Dann startet eine geheime Szene. Das Ei landet bei einem Mann im Auto auf der Windschutzscheibe.",
+   "text": "Dann startet eine geheime Szene. Das Ei landet bei einem Mann im Auto auf der Windschutzscheibe. Runter kommst du am schnellsten mit dem Fallschirm.",
    "foto": "bilder/auto.png",
    "ueber": "<g data-beben=\"1.1\" data-bdauer=\"0.5\" data-ton=\"bass\" data-wort=\"landet\"></g>",
    "fx": [
