@@ -13,15 +13,15 @@ hat = lambda n: (B / f"maske_{n}.png").exists()
 
 szenen = [
     {"kopf": "GTA 6: <b>Das echte Ei</b>",
-     "text": "Wo findet man das echte Easter Egg in GTA 6? Ein richtiges Ei, ganz oben auf einem Funkturm. Und wenn du es wirfst, passiert was Lustiges."},
+     "text": "Wo findet man das echte Easter Egg in GTA 6? Es ist ein richtiges Ei. Es liegt ganz oben auf einem Funkturm."},
     {"kopf": "Der <b>Funkturm</b>", "label": "SCHRITT 1/3",
      "text": "Fahr nach Bluegrass, nördlich von Hamlet. Dort steht ein riesiger rot-weißer Funkturm."},
     {"kopf": "7 Minuten <b>klettern</b>", "label": "SCHRITT 2/3",
-     "text": "Klettere die Leiter ganz nach oben. Das dauert ungefähr sieben Minuten, also nicht aufgeben."},
+     "text": "Klettere die Leiter ganz nach oben. Das dauert ungefähr sieben Minuten."},
     {"kopf": "Das <b>Nest</b>", "label": "SCHRITT 3/3",
      "text": "Oben liegt ein Vogelnest mit bunten Eiern. Nimm eins und wirf es mit voller Kraft nach unten."},
     {"kopf": "Volltreffer!",
-     "text": "Dann startet eine geheime Szene. Das Ei klatscht einem Mann im Auto mitten auf die Windschutzscheibe."},
+     "text": "Dann startet eine geheime Szene. Das Ei landet bei einem Mann im Auto auf der Windschutzscheibe."},
     {"kopf": "Speichern & <b>folgen</b>",
      "text": "Speicher dir das und folg für mehr!", "min_dauer": 2.2},
 ]
@@ -35,14 +35,14 @@ UEBER = [
     hv("turm", "funkturm", "blink", CYAN),
     hv("klettern", "leiter"),
     hv("nest", "vogelnest", "blink", CYAN),
-    beben(1.1, .5, wort="klatscht") + hv("auto", "windschutzscheibe"),
+    beben(1.1, .5, wort="landet") + hv("auto", "windschutzscheibe"),
 ]
 FX = [
-    [fx_farbschnitte(["EIN ECHTES", "EASTER", "EGG"], wort="richtiges", dauer=1.4)],
+    [fx_farbschnitte(["EIN ECHTES", "EASTER", "EGG"], wort="ei", dauer=1.4)],
     [],
     [fx_uhr("7 MIN", wort="sieben")],
     [],
-    [fx_streifen("VOLLTREFFER!", wort="klatscht", dauer=1.3)],
+    [fx_streifen("VOLLTREFFER!", wort="landet", dauer=1.3)],
 ]
 for i, sz in enumerate(szenen[:-1]):
     sz["foto"] = f"bilder/{BILDER[i]}.png"
