@@ -74,7 +74,7 @@ def elevenlabs_vertonen(text, stimme_id, ziel_mp3):
 
 
 QWEN_PY, WHISPER_PY = "/root/qwen-venv/bin/python", "/root/stimme-venv/bin/python"
-QWEN_STIMME = "design_tiktok"   # Wunsch des Nutzers 24.11.: „Mach mal die Stimme Design“ (Ryan klang zu langsam)
+QWEN_STIMME = "stimme_041"   # Wunsch des Nutzers 13.12.: NUR die Stimme aus Video 041, exakt so (Klon aus kanal/stimme_vorlage.wav)
 TEMPO = 1.2   # schneller als früher (1,1), Ryan war „zu langsam“
 
 

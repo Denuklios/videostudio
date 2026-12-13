@@ -25,6 +25,22 @@ Ohne Rückfragen den ganzen Ablauf durchziehen (Details: `ANLEITUNG.md`):
    - Konto, Uhrzeit und ob sofort veröffentlicht oder als Entwurf: siehe „Einstellungen“ unten.
      Ist dort nichts festgelegt, vor dem ersten Veröffentlichen einmal nachfragen.
 
+## DIE STIMME (Wunsch des Nutzers 13.12. – gilt für ALLES, hat Vorrang vor allen älteren Stimm-Regeln)
+
+„Die Stimme aus diesem Video will ich. Diese sollst du jetzt immer verwenden. Exakt so. Kein bisschen anders. Auch für den
+Abspann folg für mehr. Und auch für Jarvis nur diese.“ (gemeint: Video 041 „Paul-Walker-Auto“)
+- **Nur `stimme_041`** (Standard in `engine/stimme.py`): Qwen3-TTS **1.7B-Base, Stimm-Klon** aus `kanal/stimme_vorlage.wav`
+  (Rohaufnahme der ersten 17 s von 041) + Text `kanal/stimme_vorlage.txt`, fester Seed 41, danach Tempo ×1,2.
+  Hörprobe: `kanal/stimme_probe_041.wav`. KEINE andere Stimme mehr (kein Design, kein Ryan, kein Piper/edge-tts) – für
+  Videos, Redewendungen, Lemo-Filme, Fotos mit Ton und Jarvis. Vorlage-Dateien nie ändern oder ersetzen.
+- **Abspann** `kanal/schluss_stimme.wav` ist mit dieser Stimme erzeugt („Speicher dir das, und folg für mehr.“, 100 % Sprachcheck).
+  Andere Schlusssätze (z. B. Redewendungen) ebenfalls mit `stimme_041` sprechen.
+- Fehlt das Modell (neue Umgebung): `/root/qwen-venv/bin/python -c "from huggingface_hub import snapshot_download;
+  snapshot_download('Qwen/Qwen3-TTS-12Hz-1.7B-Base')"` (4,5 GB; vorher `~/.cache/pip` leeren).
+- Kurze Sätze falsch erkannt? Komma einfügen oder anderen `seed` in der Eingabe probieren – NICHT die Stimme wechseln.
+- **Themen nie doppelt:** Vor jedem Video `grep -ril "<Stichwort>" videos/*/post.txt hilfe_themen.md` – auch Teilthemen aus
+  Sammel-Videos zählen (Fehler 13.12.: Paul-Walker-Auto war schon in 028).
+
 ## NUR hilfreicher Content (Wunsch des Nutzers 23.11. – hat Vorrang vor allen älteren Regeln)
 
 „Ich will, dass es funktioniert mit Klicks, Views, dranbleiben und liken. Mir egal wie. Nur noch hilfreichen Content.“
@@ -42,7 +58,7 @@ Anlass: TikTok hat „GTA 6: So wirst du schnell reich“ extra geboostet (+327 
   schon im Hook ankündigen = dranbleiben) → kurzer Schluss: „Speicher dir das und folg für mehr!“ (Speichern zählt bei TikTok stark).
 - **Länge 25–40 s**, kurze Sätze. Nur belegte Tipps (mind. 2 Guide-Quellen übereinstimmend; Beträge als „ca.“), Quellen in `quellen.txt`.
 - **firstCommentText:** konkrete Frage zum Thema („Welchen Tipp kanntest du noch nicht: 1, 2 oder 3?“).
-- **Aussprache:** Stimme siehe „Zielgruppe & Trends“ (Design TikTok). JEDE Szene nach dem Erzeugen mit `engine/sprachcheck.py` prüfen; unter 90 % → Satz
+- **Aussprache:** Stimme siehe „DIE STIMME“ ganz oben (nur `stimme_041`). JEDE Szene nach dem Erzeugen mit `engine/sprachcheck.py` prüfen; unter 90 % → Satz
   umformulieren/lautschriftlich schreiben und neu erzeugen. Zahlen/Abkürzungen im Sprechtext ausschreiben
   („G T A sechs“, „zehntausend Dollar“, „Kapitel eins“), englische Namen notfalls eindeutschen.
 - **Lieber 3 starke als 5 mittelmäßige Videos pro Tag.**
@@ -80,7 +96,7 @@ die bei anderen funktionieren, ein bisschen abgewandelt.“ (Führerschein-/Umta
   für mehr!“ kommt automatisch aus der festen ruhigen Aufnahme `kanal/schluss_stimme.wav` (nicht mitsprechen lassen).
   `stimme.py` druckt danach „Tonhöhe je Szene“ – bei **WARNUNG** (Szene über 240 Hz oder > 35 % über dem Anfang; normal sind ~160–190 Hz) Satz ruhiger formulieren
   (kein „!“, kürzer) und neu erzeugen; NIE ein Video mit WARNUNG veröffentlichen.
-- **Stimme (24.11.):** Qwen3 **Design „TikTok“** (`design_tiktok`, Standard in `stimme.py`), Tempo ×1,2. Ryan war „zu langsam,
+- **Stimme (ÜBERHOLT 13.12. → „DIE STIMME“ ganz oben; alt 24.11.):** Qwen3 Design „TikTok“ (`design_tiktok`), Tempo ×1,2. Ryan war „zu langsam,
   klingt kacke“. Keine Lautschrift-Tricks.
 
 ## Einstellungen des Nutzers
