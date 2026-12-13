@@ -15,6 +15,7 @@ Keine Spielszenen, Logos oder Rockstar-Figuren – eigene Bilder.
 - [x] Wie öffnet man das Vice-City-Portal in GTA 6? → videos/038-gta6-portal (geplant 10.12. 16:00, Metricool 461963581)
 - [x] Wo findet man die geheime Forschungsstation in GTA 6? → videos/039-gta6-forschung (geplant 11.12. 16:00, Metricool 463553854)
 - [x] GTA 6: Wo findet man das echte Easter Egg? → videos/040-gta6-ei (geplant 13.12. 12:00, Metricool 465572897)
+- [x] Wo findet man das Paul-Walker-Auto in GTA 6? → videos/041-gta6-paulwalker (geplant 13.12. 16:00, Metricool 465980356)
 - [ ] GTA 6 versteckte Mechaniken: Safe mit jeder Explosion öffnen, Fokus-Modus (beide Sticks drücken), Essen beim Fahren (Kotaku, Red Bull)
 - [ ] GTA 6 Anfängerfehler: Kapitel-1-Geld nicht horten (wird nicht übernommen? prüfen), Schalldämpfer bei Ammu-Nation, Garage kaufen
 - [ ] GTA 6 schnell reisen: öffentliche Verkehrsmittel, RydeMe, Figurenwechsel (Kotaku)
