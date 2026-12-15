@@ -1,0 +1,144 @@
+{
+ "titel": "Wo findet man den Horror-Clown in GTA 6?",
+ "datei": "gta6-clown",
+ "stil": {
+  "bg1": "#0a1420",
+  "bg2": "#3a0a10",
+  "akzent": "#ff4fd8",
+  "text": "#ffffff",
+  "form": "#3ff0ff"
+ },
+ "cover": {
+  "titel": "GTA 6: <b>Horror-Clown</b>",
+  "szene": 0
+ },
+ "hook": {
+  "text": "GTA 6<br><b>HORROR-CLOWN?!</b>",
+  "dauer": 1.3
+ },
+ "musik": "spannend",
+ "emojis": {
+  "clown": "🤡",
+  "aufzug": "🛗",
+  "ballon": "🎈",
+  "luftballons": "🎈",
+  "dunkel": "🌑",
+  "unterhose": "🩲"
+ },
+ "szenen": [
+  {
+   "kopf": "GTA 6: <b>Horror-Clown</b>",
+   "text": "Wo findet man den Horror-Clown in GTA 6? Er wartet nachts in einem Aufzug in Vice Beach. Und nur wenige haben ihn gesehen.",
+   "foto": "bilder/clown.png",
+   "ueber": "<defs><mask id=\"hm1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/042-gta6-clown/bilder/maske_figur.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/042-gta6-clown/bilder/maske_figur_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"clown\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn1)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"clown\" style=\"transform-box:view-box;transform-origin:540px 710px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm1)\"/></g>",
+   "fx": [
+    {
+     "typ": "farbschnitte",
+     "dauer": 1.4,
+     "woerter": [
+      "NACHTS",
+      "IM",
+      "AUFZUG"
+     ],
+     "wort": "nachts"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/042-gta6-clown/bilder/maske_figur.png",
+    "x": 540,
+    "y": 710
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Das <b>Haymarket</b>",
+   "label": "SCHRITT 1/3",
+   "text": "Fahr zum Haymarket in Ocean Beach, ganz im Westen an der Bucht. Geh durch den Haupteingang und dann links zu den Aufzügen.",
+   "foto": "bilder/hotel.png",
+   "ueber": "<defs><mask id=\"hm2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/042-gta6-clown/bilder/maske_gebaeude.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/042-gta6-clown/bilder/maske_gebaeude_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"haymarket\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn2)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"haymarket\" style=\"transform-box:view-box;transform-origin:705px 645px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm2)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/042-gta6-clown/bilder/maske_gebaeude.png",
+    "x": 705,
+    "y": 645
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Der <b>rote Ballon</b>",
+   "label": "SCHRITT 2/3",
+   "text": "Komm nachts, am besten zwischen Mitternacht und zwei Uhr. Dann hängt am linken Aufzug ein Schild, außer Betrieb, und ein roter Ballon.",
+   "foto": "bilder/lobby.png",
+   "ueber": "<defs><mask id=\"hm3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/042-gta6-clown/bilder/maske_ballon.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/042-gta6-clown/bilder/maske_ballon_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"ballon\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn3)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"ballon\" style=\"transform-box:view-box;transform-origin:155px 545px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm3)\"/></g>",
+   "fx": [
+    {
+     "typ": "uhr",
+     "dauer": 2.0,
+     "text": "0–2 UHR",
+     "x": 540,
+     "y": 820,
+     "r": 330,
+     "wort": "mitternacht"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/042-gta6-clown/bilder/maske_ballon.png",
+    "x": 155,
+    "y": 545
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Voller <b>Ballons</b>",
+   "label": "SCHRITT 3/3",
+   "text": "Ruf den anderen Aufzug. Er kommt voller bunter Luftballons. Steig ein, drück auf Dach, und warte.",
+   "foto": "bilder/ballons.png",
+   "ueber": "<defs><mask id=\"hm4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/042-gta6-clown/bilder/maske_luft.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/042-gta6-clown/bilder/maske_luft_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"luftballons\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn4)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"luftballons\" style=\"transform-box:view-box;transform-origin:530px 830px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm4)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/042-gta6-clown/bilder/maske_luft.png",
+    "x": 530,
+    "y": 830
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Licht <b>aus</b>",
+   "text": "Das Licht flackert, alles wird dunkel, und plötzlich steht ein Clown mit Machete vor dir. Er tut dir nichts. Danach liegt vor dem Aufzug ein Gutschein für eine frische Unterhose.",
+   "foto": "bilder/clown.png",
+   "ueber": "<g data-beben=\"1.1\" data-bdauer=\"0.5\" data-ton=\"bass\" data-wort=\"plötzlich\"></g><defs><mask id=\"hm5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/042-gta6-clown/bilder/maske_figur.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/042-gta6-clown/bilder/maske_figur_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"machete\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn5)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"machete\" style=\"transform-box:view-box;transform-origin:540px 710px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm5)\"/></g>",
+   "fx": [
+    {
+     "typ": "streifen",
+     "dauer": 1.3,
+     "text": "LICHT AUS",
+     "voll": false,
+     "wort": "dunkel"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/042-gta6-clown/bilder/maske_figur.png",
+    "x": 540,
+    "y": 710
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Speichern & <b>folgen</b>",
+   "text": "Speicher dir das und folg für mehr!",
+   "min_dauer": 2.2,
+   "foto": "../../kanal/schluss.png",
+   "ueber": "<defs><mask id=\"hm6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-wort=\"folg\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn6)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-wort=\"folg\" style=\"transform-box:view-box;transform-origin:540px 860px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm6)\"/></g>",
+   "fx": [
+    {
+     "typ": "strahlen",
+     "dauer": 3.0,
+     "x": 540,
+     "y": 860,
+     "d": 0.0
+    }
+   ],
+   "bild": ""
+  }
+ ]
+}
