@@ -1,0 +1,148 @@
+{
+ "titel": "Wo findet man den Hut von Arthur Morgan in GTA 6?",
+ "datei": "gta6-cowboyhut",
+ "stil": {
+  "bg1": "#0a1420",
+  "bg2": "#3a240a",
+  "akzent": "#ff4fd8",
+  "text": "#ffffff",
+  "form": "#3ff0ff"
+ },
+ "cover": {
+  "titel": "GTA 6: <b>Arthurs Hut</b>",
+  "szene": 0
+ },
+ "hook": {
+  "text": "GTA 6<br><b>ARTHURS HUT?!</b>",
+  "dauer": 1.3
+ },
+ "musik": "spannend",
+ "emojis": {
+  "cowboyhut": "🤠",
+  "flohmarkt": "🏷️",
+  "morgens": "🌅",
+  "dollar": "💵",
+  "kleiderschrank": "👕",
+  "arthur": "🤠"
+ },
+ "szenen": [
+  {
+   "kopf": "GTA 6: <b>Arthurs Hut</b>",
+   "text": "Wo findet man den Hut von Arthur Morgan in GTA 6? Den Cowboyhut aus Red Dead Redemption zwei. Und du kannst ihn für ein paar Dollar kaufen.",
+   "foto": "bilder/hut.png",
+   "ueber": "<defs><mask id=\"hm1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_cowboyhut.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_cowboyhut_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"cowboyhut\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn1)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"cowboyhut\" style=\"transform-box:view-box;transform-origin:585px 765px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm1)\"/></g>",
+   "fx": [
+    {
+     "typ": "farbschnitte",
+     "dauer": 1.4,
+     "woerter": [
+      "RED DEAD",
+      "IN",
+      "GTA 6"
+     ],
+     "wort": "red"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_cowboyhut.png",
+    "x": 585,
+    "y": 765
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Port <b>Gellhorn</b>",
+   "label": "SCHRITT 1/3",
+   "text": "Fahr nach Port Gellhorn, ganz in den Süden. In der Orchard Avenue steht ein blaues Haus mit Flagge und Luftballons.",
+   "foto": "bilder/stadt.png",
+   "ueber": "<defs><mask id=\"hm2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_kran.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_kran_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"süden\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn2)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"süden\" style=\"transform-box:view-box;transform-origin:760px 330px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm2)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_kran.png",
+    "x": 760,
+    "y": 330
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Nur <b>morgens</b>",
+   "label": "SCHRITT 2/3",
+   "text": "Komm morgens. Nur dann ist dort ein Flohmarkt in der Einfahrt. Und erst ab Kapitel zwei.",
+   "foto": "bilder/haus.png",
+   "ueber": "<defs><mask id=\"hm3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_blauhaus.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_blauhaus_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"flohmarkt\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn3)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"flohmarkt\" style=\"transform-box:view-box;transform-origin:705px 520px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm3)\"/></g>",
+   "fx": [
+    {
+     "typ": "uhr",
+     "dauer": 2.0,
+     "text": "MORGENS",
+     "x": 540,
+     "y": 820,
+     "r": 330,
+     "wort": "morgens"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_blauhaus.png",
+    "x": 705,
+    "y": 520
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Auf dem <b>Sofa</b>",
+   "label": "SCHRITT 3/3",
+   "text": "Ganz hinten liegt der Hut auf einem Gitarrenkoffer, auf einem weißen Sofa. Er kostet nur ungefähr fünfunddreißig Dollar.",
+   "foto": "bilder/hut.png",
+   "ueber": "<defs><mask id=\"hm4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_cowboyhut.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_cowboyhut_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"gitarrenkoffer\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn4)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"gitarrenkoffer\" style=\"transform-box:view-box;transform-origin:585px 765px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm4)\"/></g>",
+   "fx": [
+    {
+     "typ": "explosion",
+     "dauer": 2.0,
+     "zahl": 35,
+     "vor": "",
+     "nach": " $",
+     "x": 540,
+     "y": 820,
+     "von": 0,
+     "wort": "ungefähr"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_cowboyhut.png",
+    "x": 585,
+    "y": 765
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Wie <b>Arthur</b>",
+   "text": "Danach ist er im Kleiderschrank von Jason und Lucia. Brauner Lederhut mit geknotetem Band, genau wie bei Arthur.",
+   "foto": "bilder/spieler.png",
+   "ueber": "<g data-beben=\"1.1\" data-bdauer=\"0.5\" data-ton=\"bass\" data-wort=\"genau\"></g><defs><mask id=\"hm5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_figur.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_figur_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"lederhut\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn5)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"lederhut\" style=\"transform-box:view-box;transform-origin:440px 1260px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm5)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/043-gta6-cowboyhut/bilder/maske_figur.png",
+    "x": 440,
+    "y": 1260
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Speichern & <b>folgen</b>",
+   "text": "Speicher dir das und folg für mehr!",
+   "min_dauer": 2.2,
+   "foto": "../../kanal/schluss.png",
+   "ueber": "<defs><mask id=\"hm6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-wort=\"folg\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn6)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-wort=\"folg\" style=\"transform-box:view-box;transform-origin:540px 860px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm6)\"/></g>",
+   "fx": [
+    {
+     "typ": "strahlen",
+     "dauer": 3.0,
+     "x": 540,
+     "y": 860,
+     "d": 0.0
+    }
+   ],
+   "bild": ""
+  }
+ ]
+}
