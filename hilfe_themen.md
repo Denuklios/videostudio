@@ -26,7 +26,7 @@ Keine Spielszenen, Logos oder Rockstar-Figuren – eigene Bilder.
 
 ## Alltag – Warum/Wie-Fragen
 
-- [ ] Warum hilft kaltes Wasser nicht gegen scharfes Essen – und was hilft wirklich? (Capsaicin, Milch/Kasein)
+- [x] Was hilft gegen scharfes Essen? → videos/044-scharfes-essen (geplant 18.12. 12:00, Metricool 473365973)
 - [ ] Warum beschlägt die Autoscheibe innen – und wie wird sie am schnellsten frei? (Klimaanlage + warm, Umluft aus)
 - [ ] Wie lange ist Essen im Kühlschrank wirklich gut? (Lebensmittelsicherheit, Quellen: BfR/Verbraucherzentrale)
 - [ ] Warum klingelt es im Ohr nach einem Konzert – und wann zum Arzt? (Tinnitus, Quellen prüfen)
