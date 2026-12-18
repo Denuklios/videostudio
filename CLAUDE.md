@@ -277,7 +277,7 @@ davon 2 GTA-Videos** (ab 21.11., weil GTA am besten läuft: 567 Aufrufe/18 Likes
 1. `git pull`. **Vorgebaute Videos:** Liegen für heute schon Ordner/Termine vor (z. B. am Vorabend gebaut, in den
    Themenlisten mit „für <Datum> <Uhrzeit>“ markiert, oder in Metricool schon eingeplant), KEINE neuen Videos für diese
    Uhrzeiten bauen – stattdessen die vorgebauten fertigstellen (fehlende Bilder, Rendern, Prüfen, Vorschau, Einplanen).
-2. **Themenwahl (ab 24.11., nur hilfreicher Content, breit):** 2–3 Alltags-/Wissens-Tipps + höchstens 1 GTA-Tipp-Video aus `hilfe_themen.md`
+2. **Themenwahl (AB 18.12.: oberste offene aus `neue_themen.md` – zeitkritische zuerst; Alltagsfragen aus `hilfe_themen.md` NICHT mehr; alt ab 24.11.:)** 2–3 Alltags-/Wissens-Tipps + höchstens 1 GTA-Tipp-Video aus `hilfe_themen.md`
    (oberste offene) + 1 Redewendung aus `sprichwoerter.md`. Sind in `hilfe_themen.md` weniger als 8 offen: per WebSearch
    neue Fragen/Tipps recherchieren, die Leute wirklich suchen (Guide-Seiten, „how to“, „warum“), nur mit ≥ 2 Quellen.
    Regeln für fremdes Material gelten (keine Spielszenen/Logos/Figuren).
