@@ -6,7 +6,7 @@ Quellen und Achtung-Hinweise je Thema: `themen_recherche/` (01-08-weitere.md, 04
 Erledigte Themen so abhaken: `- [x] … → videos/NNN-name (geplant …)`.
 
 ## Zeitkritisch (nur bis Weihnachten)
-- [ ] War Weihnachten früher verboten? – Massachusetts 1659–1681, 5 Schilling Strafe (bis 24.12.)
+- [x] War Weihnachten früher verboten? – Massachusetts 1659–1681, 5 Schilling Strafe (bis 24.12.) → videos/046-weihnachten-verboten (geplant 19.12. 19:00)
 - [ ] Hat Coca-Cola den Weihnachtsmann rot gemacht? – Nein: Nast 1881, Puck 1902 (bis 24.12., kein Logo)
 - [ ] Haben Soldaten 1914 an Weihnachten Fußball gespielt? – Weihnachtsfrieden (bis 26.12.)
 
