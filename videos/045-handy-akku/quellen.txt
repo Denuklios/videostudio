@@ -1,0 +1,8 @@
+Quellen „Darf man das Handy über Nacht laden?“
+- The Conversation – Akku-Mythen (kein Überladen, Ladesteuerung stoppt bei voll): https://theconversation.com/should-you-charge-your-phone-overnight-will-overcharging-make-it-explode-common-battery-myths-debunked-214956
+- Android Authority – Handy über Nacht laden: https://www.androidauthority.com/leave-phone-plugged-overnight-703078/
+- Tom's Guide – Optimiertes Laden (Apple wartet bei 80 %), Samsung Akkuschutz: https://www.tomsguide.com/phones/does-charging-overnight-damage-your-phone-battery
+- iFixit – Warum über 80 % schadet: https://www.ifixit.com/News/90983/why-charging-your-gadgets-over-80-is-such-a-bad-idea
+- CNET/AOL – Hitze schadet mehr als Laden über Nacht; Apple/Samsung: Betrieb 0–35 °C, Apple rät, bestimmte Hüllen beim Laden abzunehmen: https://www.aol.com/articles/leaving-phone-plugged-bad-battery-110051059.html
+- Apple Support „Akkus maximieren“: https://www.apple.com/de/batteries/maximizing-performance/
+Bilder: eigene Canva-KI-Bilder (siehe canva_ids.txt)

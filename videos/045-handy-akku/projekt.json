@@ -1,0 +1,160 @@
+{
+ "titel": "Darf man das Handy über Nacht laden?",
+ "datei": "handy-akku",
+ "stil": {
+  "bg1": "#0a0f1a",
+  "bg2": "#1a1408",
+  "akzent": "#ff4fd8",
+  "text": "#ffffff",
+  "form": "#3ff0ff"
+ },
+ "cover": {
+  "titel": "Handy über Nacht <b>laden?</b>",
+  "szene": 0
+ },
+ "hook": {
+  "text": "AKKU<br><b>KAPUTT?!</b>",
+  "dauer": 1.3
+ },
+ "musik": "spannend",
+ "emojis": {
+  "handy": "📱",
+  "akku": "🔋",
+  "laden": "🔌",
+  "hitze": "🔥",
+  "sonne": "☀️",
+  "zocken": "🎮",
+  "prozent": "🔋"
+ },
+ "szenen": [
+  {
+   "kopf": "Handy über Nacht <b>laden?</b>",
+   "text": "Darf man das Handy über Nacht laden? Ja. Aber ein anderer Fehler macht deinen Akku viel schneller kaputt.",
+   "foto": "bilder/nacht.png",
+   "ueber": "<defs><mask id=\"hm1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/045-handy-akku/bilder/maske_handy.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/045-handy-akku/bilder/maske_handy_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"nacht\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn1)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"nacht\" style=\"transform-box:view-box;transform-origin:510px 1090px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm1)\"/></g>",
+   "fx": [
+    {
+     "typ": "farbschnitte",
+     "dauer": 1.4,
+     "woerter": [
+      "NACHTS",
+      "LADEN",
+      "OK?"
+     ],
+     "wort": "darf"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/045-handy-akku/bilder/maske_handy.png",
+    "x": 510,
+    "y": 1090
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Was ist <b>schlimmer?</b>",
+   "text": "Was glaubst du, nachts laden oder beim Laden zocken? Schreib's in die Kommentare, bevor ich es auflöse.",
+   "foto": "bilder/zocken.png",
+   "ueber": "<defs><mask id=\"hm2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/045-handy-akku/bilder/maske_spielhandy.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/045-handy-akku/bilder/maske_spielhandy_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"zocken\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn2)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"zocken\" style=\"transform-box:view-box;transform-origin:607px 1115px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm2)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/045-handy-akku/bilder/maske_spielhandy.png",
+    "x": 607,
+    "y": 1115
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Kein <b>Überladen</b>",
+   "label": "FAKT 1/3",
+   "text": "Überladen gibt es nicht mehr. Moderne Handys hören bei voll von selbst auf zu laden.",
+   "foto": "bilder/kabel.png",
+   "ueber": "<defs><mask id=\"hm3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/045-handy-akku/bilder/maske_stecker.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/045-handy-akku/bilder/maske_stecker_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"überladen\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn3)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"überladen\" style=\"transform-box:view-box;transform-origin:560px 800px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm3)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/045-handy-akku/bilder/maske_stecker.png",
+    "x": 560,
+    "y": 800
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Lieber <b>80 %</b>",
+   "label": "FAKT 2/3",
+   "text": "Am langsamsten altert der Akku zwischen zwanzig und achtzig Prozent. Schalte optimiertes Laden ein. Dann wartet das Handy bei achtzig Prozent, bis du aufstehst.",
+   "foto": "bilder/nacht.png",
+   "ueber": "<defs><mask id=\"hm4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/045-handy-akku/bilder/maske_handy.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/045-handy-akku/bilder/maske_handy_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"optimiertes\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn4)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"optimiertes\" style=\"transform-box:view-box;transform-origin:510px 1090px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm4)\"/></g>",
+   "fx": [
+    {
+     "typ": "explosion",
+     "dauer": 2.0,
+     "zahl": 80,
+     "vor": "",
+     "nach": " %",
+     "x": 540,
+     "y": 820,
+     "von": 0,
+     "wort": "achtzig"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/045-handy-akku/bilder/maske_handy.png",
+    "x": 510,
+    "y": 1090
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Der echte <b>Killer</b>",
+   "label": "FAKT 3/3",
+   "text": "Der echte Killer ist Hitze. Zocken beim Laden, das Handy unterm Kissen oder in der Sonne. Über fünfunddreißig Grad leidet der Akku.",
+   "foto": "bilder/sonne.png",
+   "ueber": "<g data-beben=\"1.0\" data-bdauer=\"0.5\" data-ton=\"bass\" data-wort=\"killer\"></g><defs><mask id=\"hm5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/045-handy-akku/bilder/maske_heisshandy.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/045-handy-akku/bilder/maske_heisshandy_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"sonne\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn5)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"sonne\" style=\"transform-box:view-box;transform-origin:543px 1095px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm5)\"/></g>",
+   "fx": [
+    {
+     "typ": "streifen",
+     "dauer": 1.6,
+     "text": "HITZE = KILLER",
+     "voll": false,
+     "wort": "hitze"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/045-handy-akku/bilder/maske_heisshandy.png",
+    "x": 543,
+    "y": 1095
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Hülle <b>ab</b>",
+   "text": "Wird es beim Laden warm, nimm die Hülle ab. Das rät sogar Apple.",
+   "foto": "bilder/kabel.png",
+   "ueber": "<defs><mask id=\"hm6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/045-handy-akku/bilder/maske_stecker.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/045-handy-akku/bilder/maske_stecker_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"hülle\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn6)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"hülle\" style=\"transform-box:view-box;transform-origin:560px 800px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm6)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/045-handy-akku/bilder/maske_stecker.png",
+    "x": 560,
+    "y": 800
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Speichern & <b>folgen</b>",
+   "text": "Speicher dir das und folg für mehr!",
+   "min_dauer": 2.2,
+   "foto": "../../kanal/schluss.png",
+   "ueber": "<defs><mask id=\"hm7\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn7\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-wort=\"folg\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn7)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-wort=\"folg\" style=\"transform-box:view-box;transform-origin:540px 860px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm7)\"/></g>",
+   "fx": [
+    {
+     "typ": "strahlen",
+     "dauer": 3.0,
+     "x": 540,
+     "y": 860,
+     "d": 0.0
+    }
+   ],
+   "bild": ""
+  }
+ ]
+}
