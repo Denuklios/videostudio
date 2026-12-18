@@ -1,0 +1,160 @@
+{
+ "titel": "Haben Soldaten 1914 an Weihnachten Fußball gespielt?",
+ "datei": "weihnachtsfrieden-1914",
+ "stil": {
+  "bg1": "#0e0e0c",
+  "bg2": "#2a2418",
+  "akzent": "#ff4fd8",
+  "text": "#ffffff",
+  "form": "#3ff0ff"
+ },
+ "cover": {
+  "titel": "Fußball im <b>Krieg?</b>",
+  "szene": 0
+ },
+ "hook": {
+  "text": "FEINDE<br><b>FEIERN ZUSAMMEN</b>",
+  "dauer": 1.3
+ },
+ "musik": "episch",
+ "emojis": {
+  "weihnachtsbäume": "🎄",
+  "fußball": "⚽",
+  "kerzen": "🕯️",
+  "zigaretten": "🚬",
+  "briefen": "✉️",
+  "hand": "🤝",
+  "krieg": "💥"
+ },
+ "szenen": [
+  {
+   "kopf": "Feinde feiern <b>zusammen</b>",
+   "text": "Mitten im Ersten Weltkrieg haben Feinde zusammen Weihnachten gefeiert. Kein Film, das ist wirklich passiert.",
+   "foto": "bilder/handschlag.png",
+   "ueber": "<defs><mask id=\"hm1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_soldaten.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_soldaten_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"feinde\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn1)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"feinde\" style=\"transform-box:view-box;transform-origin:570px 1060px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm1)\"/></g>",
+   "fx": [
+    {
+     "typ": "farbschnitte",
+     "dauer": 1.4,
+     "woerter": [
+      "KRIEG",
+      "PAUSE",
+      "WEIHNACHTEN"
+     ],
+     "wort": "weihnachten"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_soldaten.png",
+    "x": 570,
+    "y": 1060
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Auch <b>Fußball?</b>",
+   "text": "Was glaubst du, haben sie auch Fußball gespielt? Ja oder nein? Schreib's in die Kommentare, bevor ich es auflöse.",
+   "foto": "bilder/fussball.png",
+   "ueber": "<defs><mask id=\"hm2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_ball.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_ball_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"fußball\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn2)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"fußball\" style=\"transform-box:view-box;transform-origin:540px 1185px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm2)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_ball.png",
+    "x": 540,
+    "y": 1185
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Heiligabend <b>1914</b>",
+   "label": "FAKT 1/3",
+   "text": "Heiligabend neunzehnhundertvierzehn. Deutsche Soldaten stellten Weihnachtsbäume mit Kerzen auf ihre Gräben und sangen Stille Nacht.",
+   "foto": "bilder/graben.png",
+   "ueber": "<defs><mask id=\"hm3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_baum.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_baum_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"weihnachtsbäume\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn3)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"weihnachtsbäume\" style=\"transform-box:view-box;transform-origin:545px 360px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm3)\"/></g>",
+   "fx": [
+    {
+     "typ": "explosion",
+     "dauer": 2.0,
+     "zahl": 1914,
+     "vor": "",
+     "nach": "",
+     "x": 540,
+     "y": 820,
+     "von": 1880,
+     "wort": "neunzehnhundertvierzehn"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_baum.png",
+    "x": 545,
+    "y": 360
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Raus ins <b>Niemandsland</b>",
+   "label": "FAKT 2/3",
+   "text": "Die Briten sangen zurück. Dann kletterten beide Seiten aus den Gräben, gaben sich die Hand und tauschten Zigaretten und Essen.",
+   "foto": "bilder/handschlag.png",
+   "ueber": "<defs><mask id=\"hm4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_soldaten.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_soldaten_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"hand\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn4)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"hand\" style=\"transform-box:view-box;transform-origin:570px 1060px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm4)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_soldaten.png",
+    "x": 570,
+    "y": 1060
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Ja, <b>Fußball!</b>",
+   "label": "FAKT 3/3",
+   "text": "Und ja, an manchen Stellen wurde wirklich Fußball gespielt. Das steht in Briefen und Tagebüchern von Soldaten.",
+   "foto": "bilder/fussball.png",
+   "ueber": "<g data-beben=\"1.0\" data-bdauer=\"0.5\" data-ton=\"bass\" data-wort=\"wirklich\"></g><defs><mask id=\"hm5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_ball.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_ball_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"fußball\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn5)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"fußball\" style=\"transform-box:view-box;transform-origin:540px 1185px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm5)\"/></g>",
+   "fx": [
+    {
+     "typ": "streifen",
+     "dauer": 1.6,
+     "text": "ES GAB FUSSBALL",
+     "voll": false,
+     "wort": "fußball"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_ball.png",
+    "x": 540,
+    "y": 1185
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Danach <b>verboten</b>",
+   "text": "Die Generäle verboten so etwas danach. So einen großen Weihnachtsfrieden mitten im Krieg gab es nie wieder.",
+   "foto": "bilder/brief.png",
+   "ueber": "<defs><mask id=\"hm6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_tagebuch.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_tagebuch_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"nie\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn6)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"nie\" style=\"transform-box:view-box;transform-origin:500px 1140px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm6)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/048-weihnachtsfrieden-1914/bilder/maske_tagebuch.png",
+    "x": 500,
+    "y": 1140
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Speichern & <b>folgen</b>",
+   "text": "Speicher dir das und folg für mehr!",
+   "min_dauer": 2.2,
+   "foto": "../../kanal/schluss.png",
+   "ueber": "<defs><mask id=\"hm7\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn7\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-wort=\"folg\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn7)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-wort=\"folg\" style=\"transform-box:view-box;transform-origin:540px 860px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm7)\"/></g>",
+   "fx": [
+    {
+     "typ": "strahlen",
+     "dauer": 3.0,
+     "x": 540,
+     "y": 860,
+     "d": 0.0
+    }
+   ],
+   "bild": ""
+  }
+ ]
+}
