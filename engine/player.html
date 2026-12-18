@@ -322,6 +322,7 @@ function zahlwort(wort) {
   const t = m[1].toLowerCase();
   if (t.length < 9 || !/(hundert|tausend|zig|ßig|zehn)/.test(t)) return wort;  // kurze Zahlwörter bleiben Wörter
   const v = zahlwert(t);
+  if (v !== null && !t.includes("tausend") && v >= 1000 && v < 2100) return String(v) + m[2];  // Jahreszahl (neunzehnhundert…) ohne Punkt
   return v === null ? wort : v.toLocaleString("de-DE") + m[2];
 }
 function gruppieren(ws) {

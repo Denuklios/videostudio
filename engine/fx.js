@@ -9,7 +9,7 @@
   const back = (t, s = 1.8) => { t = clamp(t) - 1; return 1 + t * t * ((s + 1) * t + s); };
   const hash = n => { n = Math.sin(n * 127.1 + 311.7) * 43758.5453; return n - Math.floor(n); };
   const INK = '#0b0b0f', PAPER = '#f2efe8', LIME = '#c8ff1a', ORANGE = '#ff5a1f';
-  const fmt = v => Math.round(v).toLocaleString('de-DE');
+  const fmt = v => { const r = Math.round(v); return (r >= 1000 && r < 2100) ? String(r) : r.toLocaleString('de-DE'); };  // Jahreszahlen ohne Punkt
   let g, AK = '#ff4fd8', LISTE = [];
 
   // Ein- und Ausblenden einer Überlagerung (a = Deckkraft 0..1)
