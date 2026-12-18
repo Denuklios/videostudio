@@ -1,0 +1,160 @@
+{
+ "titel": "Hat Coca-Cola den Weihnachtsmann rot gemacht?",
+ "datei": "cola-weihnachtsmann",
+ "stil": {
+  "bg1": "#140608",
+  "bg2": "#3a0c10",
+  "akzent": "#ff4fd8",
+  "text": "#ffffff",
+  "form": "#3ff0ff"
+ },
+ "cover": {
+  "titel": "Hat Cola ihn <b>rot gemacht?</b>",
+  "szene": 0
+ },
+ "hook": {
+  "text": "COLA-MYTHOS<br><b>WIDERLEGT</b>",
+  "dauer": 1.3
+ },
+ "musik": "spannend",
+ "emojis": {
+  "weihnachtsmann": "🎅",
+  "rot": "🔴",
+  "grün": "🟢",
+  "postkarten": "💌",
+  "werbung": "📺",
+  "mythen": "🤯",
+  "bart": "🧔"
+ },
+ "szenen": [
+  {
+   "kopf": "Cola hat ihn <b>rot gemacht?</b>",
+   "text": "Hat Coca-Cola den Weihnachtsmann rot gemacht? Nein. Das ist einer der größten Weihnachtsmythen.",
+   "foto": "bilder/santa.png",
+   "ueber": "<defs><mask id=\"hm1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_weihnachtsmann.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_weihnachtsmann_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"weihnachtsmann\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn1)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"weihnachtsmann\" style=\"transform-box:view-box;transform-origin:530px 1050px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm1)\"/></g>",
+   "fx": [
+    {
+     "typ": "farbschnitte",
+     "dauer": 1.4,
+     "woerter": [
+      "COLA?",
+      "NEIN!",
+      "MYTHOS"
+     ],
+     "wort": "nein"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_weihnachtsmann.png",
+    "x": 530,
+    "y": 1050
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Vorher schon <b>rot?</b>",
+   "text": "Was glaubst du, war er vor der Cola-Werbung schon rot? Ja oder nein? Schreib's in die Kommentare, bevor ich es auflöse.",
+   "foto": "bilder/altsanta.png",
+   "ueber": "<defs><mask id=\"hm2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_nikolaus.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_nikolaus_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"rot\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn2)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"rot\" style=\"transform-box:view-box;transform-origin:500px 1125px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm2)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_nikolaus.png",
+    "x": 500,
+    "y": 1125
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Früher <b>ganz anders</b>",
+   "label": "FAKT 1/3",
+   "text": "Früher sah er ganz anders aus. Mal klein wie ein Zwerg, mal in Grün, Braun oder Blau.",
+   "foto": "bilder/altsanta.png",
+   "ueber": "<defs><mask id=\"hm3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_nikolaus.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_nikolaus_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"grün\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn3)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"grün\" style=\"transform-box:view-box;transform-origin:500px 1125px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm3)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_nikolaus.png",
+    "x": 500,
+    "y": 1125
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Schon <b>um 1900 rot</b>",
+   "label": "FAKT 2/3",
+   "text": "Aber schon um neunzehnhundert trug er auf Postkarten und Zeitschriften einen roten Mantel. Mit weißem Bart und dickem Bauch.",
+   "foto": "bilder/postkarte.png",
+   "ueber": "<defs><mask id=\"hm4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_karte.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_karte_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"postkarten\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn4)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"postkarten\" style=\"transform-box:view-box;transform-origin:500px 970px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm4)\"/></g>",
+   "fx": [
+    {
+     "typ": "streifen",
+     "dauer": 1.6,
+     "text": "SCHON VORHER ROT",
+     "voll": false,
+     "wort": "roten"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_karte.png",
+    "x": 500,
+    "y": 970
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Cola kam <b>erst 1931</b>",
+   "label": "FAKT 3/3",
+   "text": "Coca-Cola startete seine Weihnachtswerbung erst neunzehnhunderteinunddreißig. Und die Firma sagt sogar selbst, rot war er schon vorher.",
+   "foto": "bilder/maler.png",
+   "ueber": "<g data-beben=\"1.0\" data-bdauer=\"0.5\" data-ton=\"bass\" data-wort=\"selbst\"></g><defs><mask id=\"hm5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_gemaelde.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_gemaelde_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"werbung\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn5)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"werbung\" style=\"transform-box:view-box;transform-origin:930px 675px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm5)\"/></g>",
+   "fx": [
+    {
+     "typ": "explosion",
+     "dauer": 2.0,
+     "zahl": 1931,
+     "vor": "",
+     "nach": "",
+     "x": 540,
+     "y": 820,
+     "von": 1880,
+     "wort": "neunzehnhunderteinunddreißig"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_gemaelde.png",
+    "x": 930,
+    "y": 675
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Nur <b>berühmt gemacht</b>",
+   "text": "Die Werbung hat ihn nur auf der ganzen Welt berühmt gemacht. Rot gemacht hat Coca-Cola den Weihnachtsmann also nicht.",
+   "foto": "bilder/santa.png",
+   "ueber": "<defs><mask id=\"hm6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_weihnachtsmann.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_weihnachtsmann_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"berühmt\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn6)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"berühmt\" style=\"transform-box:view-box;transform-origin:530px 1050px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm6)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/047-cola-weihnachtsmann/bilder/maske_weihnachtsmann.png",
+    "x": 530,
+    "y": 1050
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Speichern & <b>folgen</b>",
+   "text": "Speicher dir das und folg für mehr!",
+   "min_dauer": 2.2,
+   "foto": "../../kanal/schluss.png",
+   "ueber": "<defs><mask id=\"hm7\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn7\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-wort=\"folg\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn7)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-wort=\"folg\" style=\"transform-box:view-box;transform-origin:540px 860px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm7)\"/></g>",
+   "fx": [
+    {
+     "typ": "strahlen",
+     "dauer": 3.0,
+     "x": 540,
+     "y": 860,
+     "d": 0.0
+    }
+   ],
+   "bild": ""
+  }
+ ]
+}
