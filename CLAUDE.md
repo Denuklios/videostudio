@@ -25,6 +25,18 @@ Ohne Rückfragen den ganzen Ablauf durchziehen (Details: `ANLEITUNG.md`):
    - Konto, Uhrzeit und ob sofort veröffentlicht oder als Entwurf: siehe „Einstellungen“ unten.
      Ist dort nichts festgelegt, vor dem ersten Veröffentlichen einmal nachfragen.
 
+## KEINE Allerwelts-Themen (Wunsch des Nutzers 18.12. – hat Vorrang vor „NUR hilfreicher Content“)
+
+„Die sind dermaßen schlecht und langweilig und das kennt jeder … Handy-Akku laden … kriegst du überall hinterhergeschmissen.“
+(044 scharfes Essen, 045 Handy-Akku abgelehnt; 045 in Metricool auf Entwurf gesetzt.)
+- **Verboten:** Alltagstipps/Lifehacks, die man überall liest (Akku, Kühlschrank, Muskelkater, WLAN, Heizkosten …).
+  Die alten Alltagsfragen in `hilfe_themen.md` NICHT mehr nehmen.
+- **Gesucht:** Themen, die die junge Generation NICHT kennt und die „Was?! Echt jetzt?“ auslösen: vergessene wahre
+  Geschichten, Mysterien, verrückte Experimente, Kalter Krieg/Geheimes, alte Internet-/Gaming-Geschichte, kuriose
+  Urteile, Marken-Geheimnisse, WTF-Wissenschaft. Gern ältere Sachen, die nie viral waren.
+- Themenliste: `neue_themen.md` (Recherche von 10 Agenten, 18.12.). Test vor jedem Thema: „Hätte ein 18-Jähriger
+  das schon mal gehört?“ – Wenn ja: nicht nehmen.
+
 ## DIE STIMME (Wunsch des Nutzers 13.12. – gilt für ALLES, hat Vorrang vor allen älteren Stimm-Regeln)
 
 „Die Stimme aus diesem Video will ich. Diese sollst du jetzt immer verwenden. Exakt so. Kein bisschen anders. Auch für den

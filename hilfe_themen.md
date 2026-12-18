@@ -30,7 +30,7 @@ Keine Spielszenen, Logos oder Rockstar-Figuren – eigene Bilder.
 - [ ] Warum beschlägt die Autoscheibe innen – und wie wird sie am schnellsten frei? (Klimaanlage + warm, Umluft aus)
 - [ ] Wie lange ist Essen im Kühlschrank wirklich gut? (Lebensmittelsicherheit, Quellen: BfR/Verbraucherzentrale)
 - [ ] Warum klingelt es im Ohr nach einem Konzert – und wann zum Arzt? (Tinnitus, Quellen prüfen)
-- [x] Darf man das Handy über Nacht laden? → videos/045-handy-akku (geplant 19.12. 12:00, Metricool 474270618)
+- [x] Darf man das Handy über Nacht laden? → videos/045-handy-akku (ABGELEHNT 18.12., in Metricool Entwurf)
 - [ ] Warum bekommt man Muskelkater – und was hilft? (nicht Milchsäure!, Quellen prüfen)
 
 ## Alltag – Tipps mit Aha-Effekt (24.11.: breiter, Hauptsache Mehrwert)
