@@ -34,6 +34,11 @@ Ohne Rückfragen den ganzen Ablauf durchziehen (Details: `ANLEITUNG.md`):
 - **Gesucht:** Themen, die die junge Generation NICHT kennt und die „Was?! Echt jetzt?“ auslösen: vergessene wahre
   Geschichten, Mysterien, verrückte Experimente, Kalter Krieg/Geheimes, alte Internet-/Gaming-Geschichte, kuriose
   Urteile, Marken-Geheimnisse, WTF-Wissenschaft. Gern ältere Sachen, die nie viral waren.
+- **Redewendungen wieder erwünscht (Wunsch des Nutzers 19.12.: „Du kannst auch wieder solche Videos machen wie bei durch die
+  Lappen gehen“):** gern 1 pro Tag aus `sprichwoerter.md` als Pop-up-Buch-Film (Lemo, paper-popup, Vorlage `videos/019-lappen-popup`),
+  gesprochen mit `stimme_041`.
+- **Metricool-Limit voll (20/Monat):** im laufenden Monat nichts mehr einplanen; höchstens 1 Video/Tag vorbauen und auf freie Tage
+  im nächsten Monat legen, nie mehr als 3 im Voraus.
 - Themenliste: `neue_themen.md` (Recherche von 10 Agenten, 18.12.). Test vor jedem Thema: „Hätte ein 18-Jähriger
   das schon mal gehört?“ – Wenn ja: nicht nehmen.
 
