@@ -11,7 +11,7 @@ Erledigte Themen so abhaken: `- [x] … → videos/NNN-name (geplant …)`.
 - [x] Haben Soldaten 1914 an Weihnachten Fußball gespielt? – Weihnachtsfrieden (bis 26.12.) → videos/048-weihnachtsfrieden-1914 (geplant 24.12. 12:00)
 
 ## Top 20
-- [ ] Wie kam Pepsi an 17 sowjetische U-Boote? (nicht „6.-größte Marine“ sagen)
+- [x] Wie kam Pepsi an 17 sowjetische U-Boote? → videos/049-pepsi-uboote (geplant Di 23.12. 19:00)
 - [ ] Wie landete ein 18-Jähriger mit einem Kleinflugzeug auf dem Roten Platz? – Mathias Rust 1987
 - [ ] Wie wurde ein Postbote zwei Jahre Oberarzt? – Gert Postel
 - [ ] Was passiert, wenn du 10 Minuten in den Spiegel starrst? – Strange-Face-Illusion (Mitmach)
