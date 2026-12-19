@@ -12,7 +12,7 @@ M = lambda n: str(B / f"maske_{n}.png")
 hat = lambda n: (B / f"maske_{n}.png").exists()
 
 szenen = [
-    {"kopf": "Pepsi hatte <b>U-Boote?!</b>",
+    {"kopf": "Pepsi hatte<br><b>U-Boote?!</b>",
      "text": "Wie kam Pepsi an siebzehn U-Boote? Kein Witz. Neunzehnhundertneunundachtzig gehörte der Limo-Firma plötzlich eine ganze Flotte."},
     {"kopf": "Geklaut oder <b>bezahlt?</b>",
      "text": "Was glaubst du, geklaut oder als Bezahlung bekommen? Schreib's in die Kommentare, bevor ich es auflöse."},
@@ -72,7 +72,7 @@ for sz in szenen:
 projekt = {
     "titel": "Wie kam Pepsi an 17 U-Boote?", "datei": "pepsi-uboote",
     "stil": {"bg1": "#0c0e10", "bg2": "#1c2630", "akzent": MAG, "text": "#ffffff", "form": CYAN},
-    "cover": {"titel": "Pepsi hatte <b>U-Boote?!</b>", "szene": 0},
+    "cover": {"titel": "Pepsi hatte<br><b>U-Boote?!</b>", "szene": 0},
     "hook": {"text": "PEPSI HATTE<br><b>17 U-BOOTE</b>", "dauer": 1.3},
     "musik": "spannend",
     "emojis": {"u-boote": "🚢", "wodka": "🍾", "rubel": "💸", "schrott": "🔧", "limo": "🥤", "kriegsschiffen": "⚓"},
