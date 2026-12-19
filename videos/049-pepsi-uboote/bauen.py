@@ -72,7 +72,7 @@ for sz in szenen:
 projekt = {
     "titel": "Wie kam Pepsi an 17 U-Boote?", "datei": "pepsi-uboote",
     "stil": {"bg1": "#0c0e10", "bg2": "#1c2630", "akzent": MAG, "text": "#ffffff", "form": CYAN},
-    "cover": {"titel": "Pepsi hatte<br><b>U-Boote?!</b>", "szene": 0},
+    "cover": {"titel": "Pepsi hatte<br><b>U-Boote?!</b>", "szene": 5},
     "hook": {"text": "PEPSI HATTE<br><b>17 U-BOOTE</b>", "dauer": 1.3},
     "musik": "spannend",
     "emojis": {"u-boote": "🚢", "wodka": "🍾", "rubel": "💸", "schrott": "🔧", "limo": "🥤", "kriegsschiffen": "⚓"},
