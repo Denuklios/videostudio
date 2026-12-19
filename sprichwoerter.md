@@ -8,7 +8,7 @@ im Video ehrlich sagen („Die beliebteste Erklärung …“). Bilder: Gemälde-
 - [x] Ins Fettnäpfchen treten → videos/021-fettnaepfchen (Pop-up, für 23.11. 17:30) – Napf mit Fett/Stiefelfett am Boden im Bauernhaus, wer hineintrat, gab Ärger (gut belegt)
 - [x] Den Löffel abgeben → videos/022-loeffel (Pop-up, für 24.11. 14:00) – jeder hatte seinen eigenen Löffel, beim Tod wurde er weitergegeben (beliebteste Erklärung)
 - [ ] Jemandem auf den Leim gehen – Vogelfang mit Leimruten (gut belegt)
-- [ ] Pechvogel – Vögel, die an Pech-/Leimruten kleben blieben (gut belegt)
+- [x] Pechvogel → videos/050-pechvogel (Pop-up, geplant Fr 1.1. 14:00)
 - [ ] Einen Zahn zulegen – Kochtopf hing an einer Zahnstange über dem Feuer; einen Zahn tiefer = schneller kochen (beliebteste Erklärung, prüfen)
 - [ ] Blau machen – Färber und der „blaue Montag“ (umstritten – ehrlich so sagen)
 - [ ] Jemandem reinen Wein einschenken – Wirte streckten Wein mit Wasser (prüfen)
