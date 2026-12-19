@@ -5,3 +5,4 @@ __pycache__/
 videos/*/_bild.mp4
 videos/*/render.log
 stimme.log
+videos/*/out/
