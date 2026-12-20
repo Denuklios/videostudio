@@ -1,0 +1,159 @@
+{
+ "titel": "Wie landete ein 18-Jähriger auf dem Roten Platz?",
+ "datei": "roter-platz",
+ "stil": {
+  "bg1": "#0e0c0c",
+  "bg2": "#2a1c1c",
+  "akzent": "#ff4fd8",
+  "text": "#ffffff",
+  "form": "#3ff0ff"
+ },
+ "cover": {
+  "titel": "18 Jahre.<br><b>Roter Platz.</b>",
+  "szene": 5
+ },
+ "hook": {
+  "text": "18 JAHRE ALT<br><b>LANDET IN MOSKAU</b>",
+  "dauer": 1.3
+ },
+ "musik": "spannend",
+ "emojis": {
+  "flugzeug": "✈️",
+  "moskau": "🇷🇺",
+  "radar": "📡",
+  "funkgerät": "📻",
+  "entlassen": "💥",
+  "lagerhaft": "🔒"
+ },
+ "szenen": [
+  {
+   "kopf": "18 Jahre.<br><b>Roter Platz.</b>",
+   "text": "Ein achtzehnjähriger Deutscher landete mit einem kleinen Flugzeug mitten in Moskau. Neunzehnhundertsiebenundachtzig, mitten im Kalten Krieg.",
+   "foto": "bilder/landung.png",
+   "ueber": "<defs><mask id=\"hm1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/051-roter-platz/bilder/maske_flugzeug.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn1\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/051-roter-platz/bilder/maske_flugzeug_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"flugzeug\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn1)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"flugzeug\" style=\"transform-box:view-box;transform-origin:430px 1110px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm1)\"/></g>",
+   "fx": [
+    {
+     "typ": "farbschnitte",
+     "dauer": 1.4,
+     "woerter": [
+      "18 JAHRE",
+      "1 FLUGZEUG",
+      "MOSKAU"
+     ],
+     "wort": "moskau"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/051-roter-platz/bilder/maske_flugzeug.png",
+    "x": 430,
+    "y": 1110
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Abgeschossen <b>oder nicht?</b>",
+   "text": "Was glaubst du, wurde er abgeschossen oder nicht? Schreib's in die Kommentare, bevor ich es auflöse.",
+   "foto": "bilder/radar.png",
+   "ueber": "<defs><mask id=\"hm2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/051-roter-platz/bilder/maske_schirm.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn2\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/051-roter-platz/bilder/maske_schirm_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"abgeschossen\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn2)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"abgeschossen\" style=\"transform-box:view-box;transform-origin:540px 770px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm2)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/051-roter-platz/bilder/maske_schirm.png",
+    "x": 540,
+    "y": 770
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Start in <b>Helsinki</b>",
+   "label": "FAKT 1/3",
+   "text": "Mathias Rust startete in Helsinki. Er hatte nur rund fünfzig Flugstunden und schaltete das Funkgerät aus.",
+   "foto": "bilder/cockpit.png",
+   "ueber": "<defs><mask id=\"hm3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/051-roter-platz/bilder/maske_pilot.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn3\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/051-roter-platz/bilder/maske_pilot_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"funkgerät\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn3)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"funkgerät\" style=\"transform-box:view-box;transform-origin:345px 1130px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm3)\"/></g>",
+   "fx": [
+    {
+     "typ": "explosion",
+     "dauer": 2.0,
+     "zahl": 50,
+     "vor": "",
+     "nach": " STUNDEN",
+     "x": 540,
+     "y": 820,
+     "von": 0,
+     "wort": "fünfzig"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/051-roter-platz/bilder/maske_pilot.png",
+    "x": 345,
+    "y": 1130
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Keiner <b>schoss</b>",
+   "label": "FAKT 2/3",
+   "text": "Das Radar sah ihn, aber niemand schoss. Nach über fünf Stunden landete er direkt neben dem Roten Platz.",
+   "foto": "bilder/radar.png",
+   "ueber": "<g data-beben=\"1.0\" data-bdauer=\"0.5\" data-ton=\"bass\" data-wort=\"niemand\"></g><defs><mask id=\"hm4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/051-roter-platz/bilder/maske_schirm.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn4\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/051-roter-platz/bilder/maske_schirm_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"radar\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn4)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"radar\" style=\"transform-box:view-box;transform-origin:540px 770px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm4)\"/></g>",
+   "fx": [
+    {
+     "typ": "streifen",
+     "dauer": 1.6,
+     "text": "KEINER SCHOSS",
+     "voll": false,
+     "wort": "niemand"
+    }
+   ],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/051-roter-platz/bilder/maske_schirm.png",
+    "x": 540,
+    "y": 770
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Minister <b>gefeuert</b>",
+   "label": "FAKT 3/3",
+   "text": "Die Folgen waren riesig. Der Verteidigungsminister der Sowjetunion wurde entlassen, dazu viele hohe Offiziere.",
+   "foto": "bilder/offizier.png",
+   "ueber": "<defs><mask id=\"hm5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/051-roter-platz/bilder/maske_offizier.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn5\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/051-roter-platz/bilder/maske_offizier_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"entlassen\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn5)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"entlassen\" style=\"transform-box:view-box;transform-origin:530px 1310px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm5)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/051-roter-platz/bilder/maske_offizier.png",
+    "x": 530,
+    "y": 1310
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Vier Jahre <b>Lager</b>",
+   "text": "Rust bekam vier Jahre Lagerhaft. Nach rund vierzehn Monaten durfte er nach Hause. Und das alles wegen einem Flug mit achtzehn.",
+   "foto": "bilder/landung.png",
+   "ueber": "<defs><mask id=\"hm6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/051-roter-platz/bilder/maske_flugzeug.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn6\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/videos/051-roter-platz/bilder/maske_flugzeug_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-halten=\"2.6\" data-wort=\"achtzehn\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn6)\"/></g><g data-a=\"fade blink\" data-l=\"0.45\" data-halten=\"2.6\" data-wort=\"achtzehn\" style=\"transform-box:view-box;transform-origin:430px 1110px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #3ff0ff) drop-shadow(0 0 40px #3ff0ff)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm6)\"/></g>",
+   "fx": [],
+   "objekt": {
+    "maske": "/home/user/videostudio/videos/051-roter-platz/bilder/maske_flugzeug.png",
+    "x": 430,
+    "y": 1110
+   },
+   "bild": ""
+  },
+  {
+   "kopf": "Speichern & <b>folgen</b>",
+   "text": "Speicher dir das und folg für mehr!",
+   "min_dauer": 2.2,
+   "foto": "../../kanal/schluss.png",
+   "ueber": "<defs><mask id=\"hm7\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask><mask id=\"hn7\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"><image href=\"file:///home/user/videostudio/kanal/maske_logo_inv.png\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\"/></mask></defs><g data-a=\"fade\" data-l=\"0.35\" data-wort=\"folg\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".6\" mask=\"url(#hn7)\"/></g><g data-a=\"heben puls\" data-l=\"0.45\" data-wort=\"folg\" style=\"transform-box:view-box;transform-origin:540px 860px;filter:brightness(1.3) saturate(1.3) drop-shadow(0 0 18px #ff4fd8) drop-shadow(0 0 40px #ff4fd8)\"><image href=\"__FOTO__\" x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" preserveAspectRatio=\"xMidYMid slice\" mask=\"url(#hm7)\"/></g>",
+   "fx": [
+    {
+     "typ": "strahlen",
+     "dauer": 3.0,
+     "x": 540,
+     "y": 860,
+     "d": 0.0
+    }
+   ],
+   "bild": ""
+  }
+ ]
+}
