@@ -12,7 +12,7 @@ Erledigte Themen so abhaken: `- [x] … → videos/NNN-name (geplant …)`.
 
 ## Top 20
 - [x] Wie kam Pepsi an 17 sowjetische U-Boote? → videos/049-pepsi-uboote (geplant Di 23.12. 19:00)
-- [ ] Wie landete ein 18-Jähriger mit einem Kleinflugzeug auf dem Roten Platz? – Mathias Rust 1987
+- [x] Wie landete ein 18-Jähriger mit einem Kleinflugzeug auf dem Roten Platz? → videos/051-roter-platz (geplant Sa 2.1. 19:00)
 - [ ] Wie wurde ein Postbote zwei Jahre Oberarzt? – Gert Postel
 - [ ] Was passiert, wenn du 10 Minuten in den Spiegel starrst? – Strange-Face-Illusion (Mitmach)
 - [ ] Er steckte den Kopf in einen Teilchenbeschleuniger – und überlebte (Bugorski 1978)
