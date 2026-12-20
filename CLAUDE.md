@@ -25,6 +25,15 @@ Ohne Rückfragen den ganzen Ablauf durchziehen (Details: `ANLEITUNG.md`):
    - Konto, Uhrzeit und ob sofort veröffentlicht oder als Entwurf: siehe „Einstellungen“ unten.
      Ist dort nichts festgelegt, vor dem ersten Veröffentlichen einmal nachfragen.
 
+## KORREKTUR 20.12. – KEINE „wahren alten Geschichten“ (hat Vorrang vor dem Abschnitt darunter)
+
+„Ich habe nichts von wahren alten Geschichten erzählt, sondern eher Sachen, die man heute vielleicht nicht mehr weiß, was
+irgendwelche Tipps sind von früher. Das, was du machst, ist völliger langweiliger Scheiß. Abstellen.“
+- Die Story-Videos 046–049 und 051 (Weihnachtsverbot, Cola-Weihnachtsmann, Weihnachtsfrieden, Pepsi-U-Boote, Mathias Rust)
+  waren FALSCH verstanden. 047, 048, 049, 051 am 20.12. in Metricool auf Entwurf gesetzt. `neue_themen.md` NICHT mehr nutzen.
+- Gemeint sind **vergessene Tipps und Wissen von früher**, das heute kaum noch einer kennt. Neue Richtung erst bauen, wenn der
+  Nutzer sie bestätigt hat. Der Tageslauf ist bis dahin pausiert.
+
 ## KEINE Allerwelts-Themen (Wunsch des Nutzers 18.12. – hat Vorrang vor „NUR hilfreicher Content“)
 
 „Die sind dermaßen schlecht und langweilig und das kennt jeder … Handy-Akku laden … kriegst du überall hinterhergeschmissen.“
